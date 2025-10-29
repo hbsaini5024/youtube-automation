@@ -1,0 +1,3 @@
+drivers\BaseTest.class
+pages\HomePage.class
+tests\HomeTest.class

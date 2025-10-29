@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="5" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T09:36:25 IST" name="Suite" finished-at="2025-10-29T09:36:54 IST" duration-ms="28278">
+    <groups>
+    </groups>
+    <test started-at="2025-10-29T09:36:25 IST" name="Test" finished-at="2025-10-29T09:36:54 IST" duration-ms="28278">
+      <class name="tests.HomeTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomeTest@9597028]" started-at="2025-10-29T09:36:26 IST" name="setup" finished-at="2025-10-29T09:36:43 IST" duration-ms="17018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="makeInstance()[pri:1, instance:tests.HomeTest@9597028]" started-at="2025-10-29T09:36:43 IST" name="makeInstance" finished-at="2025-10-29T09:36:43 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- makeInstance -->
+        <test-method signature="launchYoutube()[pri:2, instance:tests.HomeTest@9597028]" started-at="2025-10-29T09:36:43 IST" name="launchYoutube" finished-at="2025-10-29T09:36:43 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchYoutube -->
+        <test-method signature="getSubscribers()[pri:0, instance:tests.HomeTest@9597028]" started-at="2025-10-29T09:36:43 IST" name="getSubscribers" finished-at="2025-10-29T09:36:54 IST" depends-on-methods="tests.HomeTest.launchYoutube" duration-ms="11125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSubscribers -->
+      </class> <!-- tests.HomeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
